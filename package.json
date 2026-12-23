@@ -1,0 +1,16 @@
+{
+  "name": "dr-graphics-imposition-studio",
+  "version": "1.0.0",
+  "description": "DR Graphics Sheet Imposition Studio",
+  "author": "DR Graphics",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win --publish never" },
+  "devDependencies": { "electron": "33.2.1", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.drgraphics.imposition",
+    "productName": "DR Graphics Imposition Studio",
+    "files": ["main.js", "app/**/*", "build/icon.png"],
+    "win": { "target": "portable", "icon": "build/icon.png" },
+    "portable": { "artifactName": "DR-Graphics-Imposition-Studio.exe" }
+  }
+}
